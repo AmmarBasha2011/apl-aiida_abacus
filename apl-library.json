@@ -1,0 +1,20 @@
+{
+  "name": "aiida_abacus",
+  "package": "aiida-abacus",
+  "version": "1.0.0",
+  "title": "مكتبة aiida_abacus للغة APL",
+  "description": "مكتبة aiida_abacus للغة APL. كلمات عربية للغة APL تلف حزمة aiida_abacus.",
+  "entry": "aiida_abacus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiida-abacus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiida_abacus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiida_abacus"
+}
