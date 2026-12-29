@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة aiida_abacus للغة APL
 
 مكتبة aiida_abacus للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aiida_abacus`.
